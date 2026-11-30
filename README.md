@@ -27,8 +27,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: []
+- Live Site URL: [https://iiirnby.github.io/Time-Tracking-Dashboard/]
 
 ## My process
 
@@ -62,5 +62,5 @@ Artificial intelligence played a significant role in this project. Since I was w
 
 ## Author
 
-- Website - []
+- Website - [https://iiirnby.github.io/Time-Tracking-Dashboard/]
 - Frontend Mentor - [@IIIRNBY]
