@@ -1,0 +1,291 @@
+:root {
+    --Purple-600: #5847eb;
+    --Orange-300: #ff8c66;
+    --Blue-300: #56c2e6;
+    --Pink-400: #ff5c7c;
+    --Green-400: #4acf81;
+    --Purple-700: #7536d3;
+    --Yellow-300: #f1c65b;
+    --lilac: #3e52a3;
+
+    --Navy-950: #0f1424;
+    --Navy-900: #1c1f4a;
+    --Purple-500: #6f76c8;
+    --Navy-200: #bdc1ff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Rubik', sans-serif;
+    color: white;
+    font-size: 1.125rem;
+    line-height: 1.5;
+    background-color: var(--Navy-950);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    justify-content: center;
+}
+
+main {
+    margin: calc(5% + 0.3125rem);
+}
+
+button { font-family: inherit;}
+
+.container-card {
+    display: grid;
+    gap: clamp(1.25rem, 1.5vw, 1.875rem);
+}
+
+.user-card {
+    background-color: var(--Navy-900);
+    border-radius: 20px;
+}
+
+.user-card__container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(1rem, 5vw, 3rem);
+    background-color: var(--Purple-600);
+    border-radius: 20px;
+    padding-block: 1.875rem;
+    padding-inline: clamp(1.875rem, 5vw, 2.3125rem);
+}
+
+.user-card__avatar {
+    width: clamp(4.375rem, 15vw, 5.625rem);
+    height: clamp(4.375rem, 15vw, 5.625rem);
+    border: 3.5px solid white;
+    border-radius: 50%;
+}
+
+.user-card__desc {
+    color: var(--Navy-200);
+    font-size: 1rem;
+    font-weight: 300;
+}
+
+.user-card__name {
+    font-size: clamp(1.25rem, 5vw, 2.625rem);
+    font-weight: 300;
+    letter-spacing: 0.03125em;
+    line-height: 1.2;
+}
+
+.user-card__period {
+    display: flex;
+    gap: clamp(2.1875rem, 10vw, 6.25rem);
+    justify-content: center;
+    padding-block: clamp(1.5625rem, 2.5vw, 2.1875rem);
+    padding-inline: 2.3125rem 1.25rem;
+}
+
+.period__btn {
+    border: none;
+    background-color: inherit;
+    color: var(--Purple-500);
+    font-size: clamp(1rem, 1.5vw, 1.25rem);
+    font-weight: 400;
+    letter-spacing: 0.03125em;
+    cursor: pointer;
+    transition: color 0.3s ease, font-weight 0.3s ease;
+}
+
+.period__btn--active {
+    color: white;
+}
+
+.information-card {
+    display: flex;
+    height: clamp(10.3125rem, 37vw, 15.625rem);
+    border-radius: 20px;
+}
+
+.card--work { 
+    background: url(images/icon-work.svg) no-repeat 90% -5%;
+    background-color: var(--Orange-300);
+}
+
+.card--play {
+    background: url(images/icon-play.svg) no-repeat 90% -5%;
+    background-color: var(--Blue-300);
+}
+
+.card--study {
+    background: url(images/icon-study.svg) no-repeat 90% -5%;
+    background-color: var(--Pink-400);
+}
+
+.card--exercise {
+    background: url(images/icon-exercise.svg) no-repeat 90% -5%;
+    background-color: var(--Green-400);
+}
+
+.card--social {
+    background: url(images/icon-social.svg) no-repeat 90% -5%;
+    background-color: var(--Purple-700);
+}
+
+.card--self-care {
+    background: url(images/icon-self-care.svg) no-repeat 90% -5%;
+    background-color: var(--Yellow-300);
+}
+
+.information-card__content {
+    align-self: flex-end;
+    width: 100%;
+    background-color: var(--Navy-900);
+    padding: clamp(1.5625rem, 5vw, 2.1875rem);
+    border-radius: 20px;
+    transition: background-color 0.3s ease;
+    cursor: pointer;
+}
+
+.information-card__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header__title {
+    font-size: clamp(1.125rem, 5vw, 1.375rem);
+    font-weight: 500;
+}
+
+.header__btn {
+    border: none;
+    background-color: inherit;
+}
+
+.header__menu-icon {
+    display: block;
+    cursor: pointer;
+    padding-block: 7px;
+}
+
+.information-card__hours {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hours__current {
+    font-size: clamp(1.75rem, 8vw, 3.375rem);
+    font-weight: 300;
+}
+
+.hours__previous {
+    color: var(--Purple-500);
+    font-size: clamp(0.75rem, 4vw, 1rem);
+    font-weight: 300;
+    transition: color 0.3s ease, font-weight 0.3s ease;
+}
+
+.attribution {
+    font-size: 0.6875rem;
+    text-align: center;
+}
+
+.attribution a {
+    color: var(--lilac);
+    transition: color 0.3s ease;
+}
+
+@media (min-width: 48rem) {
+    .container-card {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(4, auto);
+    }
+
+    .user-card {
+        grid-column: 1 / span 2;
+    }
+
+    .information-card {
+        height: clamp(14.6875rem, 32vw, 15.9375rem);
+    }
+
+    .information-card__hours {
+        flex-direction: column;
+        align-items: start;
+    }
+}
+
+@media (min-width: 64rem) {
+    .container-card {
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+        width: clamp(56.25rem, 90vw, 75rem);
+    }
+
+    .user-card {
+        grid-column: 1;
+        grid-row: 1 / span 2;
+        width: clamp(14.0625rem, 22vw, 17.5rem);
+    }
+
+    .information-card {
+        height: clamp(15.9375rem, 24.5vw, 16.9375rem);
+    }
+
+    .user-card__container {
+        flex-direction: column;
+        align-items: start;
+        padding-block: 1.875rem 5rem;
+    }
+
+    .user-card__period {
+        flex-direction: column;
+        align-items: start;
+        gap: clamp(1.25rem, 2.65vw, 1.625rem);
+        
+    }
+
+    .period__btn:hover {
+        color: white;
+    }
+
+    .information-card__content:hover:not(:has(.header__menu-icon:hover)) {
+        background-color: var(--Purple-500);
+    }
+
+    .information-card__content:hover:not(:has(.header__menu-icon:hover)) .hours__previous {
+        color: var(--Navy-200);
+        font-weight: 400;
+    }
+
+    .information-card__hours {
+        flex-direction: column;
+        align-items: start;
+    }
+
+    .attribution a:hover {
+        color: var(--Orange-300);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .period__btn {
+        transition: none;
+    }
+
+    .information-card__content {
+        transition: none;
+    }
+
+    .hours__previous {
+        transition: none;
+    }
+
+    .attribution a {
+        transition: none;
+    }
+}

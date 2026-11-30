@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <title>Frontend Mentor | Time tracking dashboard</title>
+
+  <script defer src="script.js"></script>
+
+</head>
+<body>
+  <main>
+    <article class="container-card">
+      <section class="user-card">
+
+        <div class="user-card__container">
+          <img src="images/image-jeremy.png" alt="user avatar" class="user-card__avatar">
+          <div class="user-card__about-user">
+            <p class="user-card__desc"> Report for </p>
+            <h1 class="user-card__name"> Jeremy Robson </h1>
+          </div>
+        </div>
+
+        <div class="user-card__period">
+          <button class="period__btn" data-period="daily" type="button"> Daily </button>
+          <button class="period__btn" data-period="weekly" type="button"> Weekly </button>
+          <button class="period__btn" data-period="monthly" type="button"> Monthly </button>
+        </div>
+        
+      </section>
+
+      <template id="template-card">
+        <section class="information-card">
+
+          <div class="information-card__content">
+            <header class="information-card__header">
+              <h2 class="header__title"></h2>
+              <button class="header__btn" type="button">
+                <img src="images/icon-ellipsis.svg" alt="three-dot menu icon" class="header__menu-icon">
+              </button>
+            </header>
+
+            <div class="information-card__hours">
+              <h3 class="hours__current"></h3>
+              <p class="hours__previous"></p>
+            </div>
+          </div>
+
+        </section>
+      </template>
+
+    </article>
+  </main>
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="https://www.frontendmentor.io/profile/IIIRNBY">IIIRNBY</a>.
+  </footer>
+</body>
+</html>
